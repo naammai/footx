@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>footX - Timeless Leather Footwear</title>
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome CDN for reliable social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2j+d2C9d8S3TqP8F5z8D+6z4k9T+1s9+Q8tQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* Custom font families from Google Fonts */
+        .font-serif-brand {
+            font-family: 'Playfair Display', serif;
+        }
+        .font-sans-body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar styling for a more refined look */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        body::-webkit-scrollbar-thumb {
+            background-color: #A67C52;
+            border-radius: 4px;
+        }
+        body::-webkit-scrollbar-track {
+            background-color: #3b0003;
+        }
+    </style>
+</head>
+<body class="bg-[#3b0003] text-[#F4EDE4] font-sans-body antialiased">
+
+    <!-- Main Container -->
+    <div class="flex flex-col min-h-screen p-8 md:p-16 lg:p-24">
+
+        <!-- Hero Section -->
+        <header class="flex-grow flex flex-col items-center justify-center text-center space-y-8">
+            <!-- footX Logo -->
+            <img 
+                src="footX.jpg" 
+                alt="footX Brand Logo" 
+                class="w-48 h-auto max-w-full rounded-md"
+                loading="lazy"
+            >
+
+            <!-- Subheadline -->
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif-brand font-light leading-snug tracking-wide max-w-lg">
+                Timeless leather. Modern step.
+            </h1>
+
+            <!-- Shop Now Button -->
+            <a 
+                href="https://wa.me/923318666628" 
+                target="_blank" 
+                class="inline-block px-8 py-3 mt-4 text-[#3b0003] bg-[#F4EDE4] font-bold tracking-wide rounded-full transition-all duration-300 ease-in-out hover:bg-[#A67C52] hover:text-[#F4EDE4] hover:scale-105 shadow-lg"
+            >
+                Shop Now
+            </a>
+        </header>
+
+        <!-- About Us Section -->
+        <section class="flex flex-col items-center justify-center text-center mt-24">
+            <!-- The About Us content is now in a separate div with a darker background and rounded corners -->
+            <div class="bg-[#2a0002] p-8 md:p-12 lg:p-16 rounded-3xl max-w-3xl mx-auto shadow-2xl">
+                <!-- About Us Heading -->
+                <h2 class="text-3xl sm:text-4xl font-serif-brand font-light leading-snug tracking-wide mb-8">
+                    About Us
+                </h2>
+                <!-- Soft Divider Line -->
+                <hr class="w-1/4 h-px bg-[#A67C52] border-0 rounded-full mb-8 mx-auto">
+                
+                <!-- About Us Detailed Paragraph -->
+                <p class="text-base md:text-lg leading-relaxed px-4">
+                    At footX, we craft premium leather shoes designed for style, comfort, and legacy. We believe that true quality is timeless. Each pair is meticulously handcrafted by skilled artisans, using only the finest full-grain leather sourced responsibly. Rooted in heritage and built for the modern man, our footwear is an investment in both your wardrobe and your personal journey. We are committed to creating pieces that not only last, but get better with age, telling your unique story with every step.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Social Media Buttons - Now using Font Awesome for reliability -->
+        <div class="flex justify-center space-x-6 mt-8">
+            <!-- Instagram Button -->
+            <a 
+                href="https://www.instagram.com/footx.pk" 
+                target="_blank" 
+                class="inline-flex items-center justify-center h-12 w-12 text-[#3b0003] bg-[#F4EDE4] rounded-full transition-all duration-300 ease-in-out hover:bg-[#A67C52] hover:text-[#F4EDE4] hover:scale-110 shadow-lg"
+                aria-label="Visit footX on Instagram"
+            >
+                <i class="fab fa-instagram fa-xl"></i>
+            </a>
+            
+            <!-- TikTok Button -->
+            <a 
+                href="https://www.tiktok.com/@footx.pk" 
+                target="_blank" 
+                class="inline-flex items-center justify-center h-12 w-12 text-[#3b0003] bg-[#F4EDE4] rounded-full transition-all duration-300 ease-in-out hover:bg-[#A67C52] hover:text-[#F4EDE4] hover:scale-110 shadow-lg"
+                aria-label="Visit footX on TikTok"
+            >
+                <i class="fab fa-tiktok fa-xl"></i>
+            </a>
+        </div>
+
+        <!-- Location Section -->
+        <section class="flex flex-col items-center justify-center text-center mt-16">
+            <!-- Location Block as a clickable link -->
+            <a 
+                href="https://maps.app.goo.gl/ThY6Z1vYYjyUX2G2A?g_st=aw" 
+                target="_blank" 
+                class="flex items-center space-x-2 text-lg md:text-xl font-serif-brand text-[#A67C52] hover:text-[#F4EDE4] transition-colors duration-300"
+            >
+                <!-- Location Icon (SVG) -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Chamra Mandi, Lahore, Pakistan</span>
+            </a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="flex flex-col items-center text-center mt-24 pb-8">
+            <p class="mt-4 text-xs">Full website coming soon.</p>
+        </footer>
+    </div>
+</body>
+</html>
